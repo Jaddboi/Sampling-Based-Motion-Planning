@@ -9,10 +9,6 @@
 
 This project investigates the performance of three sampling-based path planning algorithms: Rapidly-exploring Random Trees (RRT), RRT*, and Informed RRT*. This project evaluates the effects of improved parent selection, rewiring, and informed sampling on path quality, computational efficiency, and convergence across environments of varying complexity.
 
-### Research Question
-
-How do rewiring and informed sampling affect the performance, path quality, and convergence of sampling-based path planning algorithms across different environments and computational budgets?
-
 ### Objectives
 
 - Implement RRT, RRT*, and Informed RRT* within a common path planning framework.
