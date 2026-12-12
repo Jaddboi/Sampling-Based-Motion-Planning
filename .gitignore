@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.pytest_cache/
+
+# experimental results
+results/
+
+# generated figures and local screenshots
+/Figure_*.png
+/experimental_environments.png
+/Screenshot*.png
+
+# local submission archives
+*.zip
